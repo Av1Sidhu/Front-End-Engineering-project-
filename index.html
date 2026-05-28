@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gharvora - Ghar Jaisa Khana, Anywhere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+    <nav>
+        <a href="#" class="logo">Gharvora.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#cart">Cart</a></li>
+        </ul>
+        <input type="text" id="search" placeholder="Search food...">
+
+<select id="filter">
+    <option value="all">All</option>
+    <option value="veg">Veg</option>
+    <option value="nonveg">Non-Veg</option>
+</select>
+
+<select id="sort">
+    <option value="default">Sort</option>
+    <option value="low">Price Low to High</option>
+    <option value="high">Price High to Low</option>
+</select>
+
+<button id="dark-mode">🌙</button>
+
+<span id="cart-count">0</span>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Mom's Kitchen, Delivered.</h1>
+        <p>Fresh, healthy, and hygienic home-style meals for students and professionals.</p>
+        <a href="#menu" class="btn-main">View Today's Menu</a>
+    </div>
+</section>
+
+<section id="menu" class="container">
+    <h2>Our Popular Tiffins</h2>
+    <div class="menu-grid">
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=600&auto=format&fit=crop" class="menu-img">
+            <div class="menu-info">
+                <h3>Standard Veg Thali</h3>
+                <p>Yellow Dal Tadka, Seasonal Sabzi, 4 Phulka, Rice.</p>
+                <div class="menu-price">99</div>
+                <p>Calories: 450 kcal</p>
+                <button class="add-cart" data-name="Standard Veg Thali" data-price="99" data-calories="450" data-type="veg">Add to Cart</button>
+                <button class="order-now">Order Now</button>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=600&auto=format&fit=crop" class="menu-img">
+            <div class="menu-info">
+                <h3>Premium Paneer Thali</h3>
+                <p>Shahi Paneer, Dal Makhani, Veg Pulao.</p>
+                <div class="menu-price">149</div>
+                <p>Calories: 650 kcal</p>
+                <button class="add-cart" data-name="Premium Paneer Thali" data-price="149" data-calories="650" data-type="veg">Add to Cart</button>
+                <button class="order-now">Order Now</button>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_300,h_300,c_fit/FOOD_CATALOG/IMAGES/CMS/2025/8/18/362cf8f6-dba9-4583-bcb6-f6a807b48df5_d5e1b37d-b7bd-43a4-b6af-7693f4a2213b.jpg" class="menu-img">
+            <div class="menu-info">
+                <h3>Ghee Khichdi Comfort</h3>
+                <p>Moong Dal Khichdi with Ghee.</p>
+                <div class="menu-price">110</div>
+                <p>Calories: 400 kcal</p>
+                <button class="add-cart" data-name="Ghee Khichdi Comfort" data-price="110" data-calories="400" data-type="veg">Add to Cart</button>
+                <button class="order-now">Order Now</button>
+            </div>
+        </div>
+
+<!-- 4 -->
+<div class="menu-card">
+    <img src="https://masalaandchai.com/wp-content/uploads/2025/09/Rajma-Masala.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Rajma Chawal</h3>
+        <p>Punjabi rajma with steamed rice.</p>
+        <div class="menu-price">120</div>
+        <p>Calories: 550 kcal</p>
+        <button class="add-cart" data-name="Rajma Chawal" data-price="120" data-calories="550" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 5 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9iTmuWENWoVtoBf5yum0NGoS0y19IrRlZfQ&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Chole Bhature</h3>
+        <p>Spicy chole with fluffy bhature.</p>
+        <div class="menu-price">130</div>
+        <p>Calories: 700 kcal</p>
+        <button class="add-cart" data-name="Chole Bhature" data-price="130" data-calories="700" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 6 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT01NczhFHIVqFmybdbOoYuKAI150j-tZQbgw&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Aloo Paratha</h3>
+        <p>Stuffed paratha with butter & curd.</p>
+        <div class="menu-price">80</div>
+        <p>Calories: 350 kcal</p>
+        <button class="add-cart" data-name="Aloo Paratha" data-price="80" data-calories="350" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 7 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYH7H-KRy-dnN9To-d5TJu7dKpY3f_nr0w3Q&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Masala Dosa</h3>
+        <p>Crispy dosa with potato filling.</p>
+        <div class="menu-price">110</div>
+        <p>Calories: 300 kcal</p>
+        <button class="add-cart" data-name="Masala Dosa" data-price="110" data-calories="300" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 8 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcBlpPJMH6jZgmhCX6UXqeChwed0Sf7WYT-Q&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Veg Biryani</h3>
+        <p>Spiced basmati rice with vegetables.</p>
+        <div class="menu-price">140</div>
+        <p>Calories: 600 kcal</p>
+        <button class="add-cart" data-name="Veg Biryani" data-price="140" data-calories="600" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 9 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_JfZHtD_jlggLqhDlthd7Jg2o4gt7OrWH7w&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Paneer Butter Masala</h3>
+        <p>Creamy paneer curry.</p>
+        <div class="menu-price">160</div>
+        <p>Calories: 650 kcal</p>
+        <button class="add-cart" data-name="Paneer Butter Masala" data-price="160" data-calories="650" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 10 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAM_sU4h_Iz_foXrcRwo2H0NBHIgFdCv_KbA&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Dal Makhani</h3>
+        <p>Slow-cooked creamy black dal.</p>
+        <div class="menu-price">120</div>
+        <p>Calories: 500 kcal</p>
+        <button class="add-cart" data-name="Dal Makhani" data-price="120" data-calories="500"data-type="veg">Add to Cart </button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 11 -->
+<div class="menu-card">
+    <img src="https://www.indianveggiedelight.com/wp-content/uploads/2019/07/veg-pulao-featured.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Veg Pulao</h3>
+        <p>Light and aromatic rice dish.</p>
+        <div class="menu-price">100</div>
+        <p>Calories: 400 kcal</p>
+        <button class="add-cart" data-name="Veg Pulao" data-price="100" data-calories="400" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 12 -->
+<div class="menu-card">
+    <img src="https://vaya.in/recipes/wp-content/uploads/2018/02/Idli-and-Sambar-1.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Idli Sambhar</h3>
+        <p>Soft idlis with sambhar.</p>
+        <div class="menu-price">90</div>
+        <p>Calories: 250 kcal</p>
+        <button class="add-cart" data-name="Idli Sambhar" data-price="90" data-calories="250" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 13 -->
+<div class="menu-card">
+    <img src="https://img-cdn.publive.online/fit-in/640x430/filters:format(webp)/sanjeev-kapoor/media/media_files/2025/01/18/XDl825hxbLERwrVTuj2u.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Poha</h3>
+        <p>Light breakfast poha.</p>
+        <div class="menu-price">70</div>
+        <p>Calories: 200 kcal</p>
+        <button class="add-cart" data-name="Poha" data-price="70" data-calories="200" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 14 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR62An25qATwuE83QS6U4uid1_fK5kigq9gMQ&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Upma</h3>
+        <p>South Indian savory dish.</p>
+        <div class="menu-price">75</div>
+        <p>Calories: 220 kcal</p>
+        <button class="add-cart" data-name="Upma" data-price="75" data-calories="220" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 15 -->
+<div class="menu-card">
+    <img src="https://www.indianveggiedelight.com/wp-content/uploads/2018/12/veg_masala_maggi_thumbnail.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Maggi</h3>
+        <p>Classic masala noodles.</p>
+        <div class="menu-price">60</div>
+        <p>Calories: 300 kcal</p>
+        <button class="add-cart" data-name="Maggi" data-price="60" data-calories="300" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 16 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzxEHCt9OV8UnZ5F74npsNHaWACrPmiU-F1w&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Fried Rice</h3>
+        <p>Indo-Chinese fried rice.</p>
+        <div class="menu-price">130</div>
+        <p>Calories: 500 kcal</p>
+        <button class="add-cart" data-name="Fried Rice" data-price="130" data-calories="500" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 17 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC8Zx7JFzY7GBiGycG-177gqZIJ_YsHUHEtQ&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Hakka Noodles</h3>
+        <p>Stir-fried noodles.</p>
+        <div class="menu-price">120</div>
+        <p>Calories: 480 kcal</p>
+        <button class="add-cart" data-name="Hakka Noodles" data-price="120" data-calories="480" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 18 -->
+<div class="menu-card">
+    <img src="https://i.ytimg.com/vi/_dHK6fe-AYM/maxresdefault.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Stuffed Kulcha</h3>
+        <p>Amritsari kulcha with chole.</p>
+        <div class="menu-price">140</div>
+        <p>Calories: 650 kcal</p>
+        <button class="add-cart" data-name="Stuffed Kulcha" data-price="140" data-calories="650" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 19 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHG0FTpTC8amad_CVA1g-bgNsobL1upPu8bQ&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Egg Curry</h3>
+        <p>Boiled eggs in spicy gravy.</p>
+        <div class="menu-price">130</div>
+        <p>Calories: 550 kcal</p>
+        <button class="add-cart" data-name="Egg Curry" data-price="130" data-calories="550" data-type="non veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 20 -->
+<div class="menu-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ulg3w0NqbnxNTxtewVnbWpO6yvn8KvrgXA&s" class="menu-img">
+    <div class="menu-info">
+        <h3>Chicken Curry</h3>
+        <p>Homestyle chicken curry.</p>
+        <div class="menu-price">180</div>
+        <p>Calories: 700 kcal</p>
+        <button class="add-cart" data-name="Chicken Curry" data-price="180" data-calories="700" data-type="non veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 21 -->
+<div class="menu-card">
+    <img src="https://www.licious.in/blog/wp-content/uploads/2020/10/butter-chicken--600x600.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Butter Chicken</h3>
+        <p>Creamy tomato chicken curry.</p>
+        <div class="menu-price">200</div>
+        <p>Calories: 750 kcal</p>
+        <button class="add-cart" data-name="Butter Chicken" data-price="200" data-calories="750" data-type="non veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 22 -->
+<div class="menu-card">
+    <img src="https://images.jdmagicbox.com/quickquotes/images_main/mtc0mjk2ndu1mw-1742964553-p7z36f26.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Plain Roti Set</h3>
+        <p>4 soft rotis.</p>
+        <div class="menu-price">40</div>
+        <p>Calories: 200 kcal</p>
+        <button class="add-cart" data-name="Plain Roti Set" data-price="40" data-calories="200" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+<!-- 23 -->
+<div class="menu-card">
+    <img src="https://www.indianveggiedelight.com/wp-content/uploads/2022/08/curd-rice-featured.jpg" class="menu-img">
+    <div class="menu-info">
+        <h3>Curd Rice</h3>
+        <p>South Indian comfort food.</p>
+        <div class="menu-price">90</div>
+        <p>Calories: 300 kcal</p>
+        <button class="add-cart" data-name="Curd Rice" data-price="90" data-calories="300" data-type="veg">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+    </div>
+</div>
+
+
+    </div>
+</section>
+
+<!-- CART SECTION -->
+<section id="cart" class="container">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3>Total Price: ₹<span id="total-price">0</span></h3>
+    <h3>Total Calories: <span id="total-calories">0</span> kcal</h3>
+    <button id="checkout" class="btn-main">Order Now</button>
+</section>
+
+<section id="about" class="container">
+        <h2>About Gharvora</h2>
+        <div class="about-section">
+            <div class="about-text">
+                <h3>The Taste of Home</h3>
+                <p>Gharvora was started with a simple mission: to ensure that no student or working professional misses the warmth of a home-cooked meal. We know how hard it is to focus on work or studies when you're eating oily, unhygienic outside food.</p>
+                <br>
+                <p>Our kitchen follows the same recipes our mothers use—less oil, fresh spices, and lots of love. Every tiffin is packed with nutrition and the authentic taste of "Ghar ka Khana".</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=600&auto=format&fit=crop" alt="Kitchen">
+            </div>
+        </div>
+    </section>
+
+<section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-container">
+            <div>
+                <h3>Get in Touch</h3>
+                <p>Have questions about our monthly plans or special diet requirements? Drop us a message!</p>
+                <br>
+                <p><strong>📍 Address:</strong> 123 Foodie Street, Sector 5, Chandigarh</p>
+                <p><strong>📞 Phone:</strong> +91 98765 43210</p>
+                <p><strong>✉️ Email:</strong> aeshitakashyap@gharvora.in</p>
+            </div>
+            <div class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea rows="5" placeholder="Your Message or Tiffin Requirement"></textarea>
+                <button>Send Message</button>
+            </div>
+            <div id="contact-message-box"></div>
+        </div>
+    </section>
+
+<footer>
+    <p>&copy; 2026 Gharvora.in</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
